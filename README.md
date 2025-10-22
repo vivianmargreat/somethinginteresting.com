@@ -1,0 +1,2 @@
+# somethinginteresting.com
+Something...  Cool
